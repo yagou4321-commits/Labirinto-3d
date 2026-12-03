@@ -9,7 +9,7 @@ Disciplina: Modelagem e Construção  de Aplicações 3D
 ## Integrantes
 
 - Yago Abrão Freire ( yagou4321-commits - E-mail: Yagou4321@gmail.com )
-- Davi Vidal Reginaldo Coelho (davivrcoelho8-spec - E-mail)
+- Davi Vidal Reginaldo Coelho (davivrcoelho8-spec - E-mail: davivrcoelho8@gmail.com)
 
 
 ## Professor
